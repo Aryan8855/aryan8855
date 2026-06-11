@@ -24,7 +24,7 @@
 <!-- Connect with me -->
 <h3 align="center" style="color:#00ffe0;">Connect with me 🌐</h3>
 <p align="center">
-  <a href="https://www.linkedin.com/in/aryan-giri-30a551328/" target="_blank">
+  <a href="https://www.linkedin.com/in/aryan-giri-6332293a8/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BAAhkBJDFRxmtOZO4xozjDQ%3D%3D" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/aryan8855" target="_blank">
